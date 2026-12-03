@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "category": "Companions",
+      "insertBefore": "Blocks",
+      "entries": [
+        {
+          "piece": "mod:companions-house",
+          "name": "Companion House",
+          "like": "#124|#67581667",
+          "costScale": 2.0,
+          "description": "A kennel for your Trail Hound, with a water bowl by the door. Use it to send your hound home, use it again to call it back. Costs 2x a Platform."
+        }
+      ]
+    }
+  ]
+}

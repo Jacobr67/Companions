@@ -1,0 +1,25 @@
+{
+  "id": "companions",
+  "name": "Companions",
+  "version": "1.1.0",
+  "author": "Jacob Rasmussen",
+  "description": "A loyal Trail Hound that keeps you company: it follows you, stays where you tell it, comes when you whistle and lives in a Companion House you build, with its name shown above it.",
+  "loaderApi": 3,
+  "minLoaderVersion": "0.8.0",
+  "singleplayerOnly": true,
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "companions.CompanionsMod",
+  "data": {
+    "models": [
+      "data/models"
+    ],
+    "descriptors": [
+      "data/descriptors"
+    ],
+    "menu": [
+      "data/menu.json"
+    ]
+  }
+}

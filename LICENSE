@@ -1,0 +1,25 @@
+CREDITS AND LICENSE - Companions 1.1.0 (mod for EdenMods)
+=========================================================
+
+AUTHOR
+- Companions (code, 3D models, animation, sounds, documentation): Jacob Rasmussen.
+
+LICENSE
+- Companions: All rights reserved unless stated otherwise.
+
+THIRD-PARTY
+- It requires EdenMods (Eden Mod Loader 0.8.0+), which bundles ASM 9.7.1 under the BSD-3-Clause license
+  (see CREDITS-LICENSE.txt in the loader download). ASM is not included in this mod.
+- fonts/hud.fnt + fonts/hud.png (also inside companions.jar): a bitmap font rendered by tools/gen_font.py from
+  DejaVu Sans Bold. DejaVu fonts: Copyright (c) 2003 Bitstream, Inc. (Bitstream Vera), DejaVu changes are in the
+  public domain. Bitstream Vera Fonts Copyright: free to use, copy, modify and distribute, provided the copyright
+  notice is kept and the font is not sold by itself; "Bitstream" and "Vera" are trademarks of Bitstream, Inc.
+  Full licence: fonts/LICENSE-DejaVu.txt (also https://dejavu-fonts.github.io/License.html)
+
+GAME CONTENT AND AFFILIATION
+- No Osaris Games files are included in this download. No game files are copied, modified or redistributed.
+- The models (data/models) are original. Their surfaces point at one plain region of the game's own texture atlas,
+  which is read at runtime from your own installation and is not included here.
+- All sounds (sounds/*.ogg) are synthesized from scratch for this mod (no recordings or samples).
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.
